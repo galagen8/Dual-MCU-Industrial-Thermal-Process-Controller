@@ -97,11 +97,12 @@ graph LR
 
 | 3.3V Buck Converter (2D Copper) | 3.3V Buck Converter (3D View) |
 | :---: | :---: |
-| <img width="100%" alt="3.3V 2D" src="ВСТАВИТЬ_ССЫЛКУ_3V3_2D" /> | <img width="100%" alt="3.3V 3D" src="ВСТАВИТЬ_ССЫЛКУ_3V3_3D" /> |
+| <img width=55%" alt="3.3V 2D" src="https://github.com/user-attachments/assets/30f6659b-d0d5-4140-9b9a-a6256956bffb" /> | <img width="65%" alt="3.3V 3D" src="https://github.com/user-attachments/assets/6514f0ce-8f4c-45cb-8e3c-f5344e330494" /> |
 
 | 5V Buck Converter (2D Copper) | 5V Buck Converter (3D View) |
 | :---: | :---: |
-| <img width="100%" alt="5V 2D" src="ВСТАВИТЬ_ССЫЛКУ_5V_2D" /> | <img width="100%" alt="5V 3D" src="ВСТАВИТЬ_ССЫЛКУ_5V_3D" /> |
+| <img width="55%" alt="5V 2D" src="https://github.com/user-attachments/assets/893bbadf-b606-4066-bb46-c0730cff6e6c" /> | <img width="65%" alt="5V 3D" src="https://github.com/user-attachments/assets/c38bd899-e380-4270-b486-e5fac4b596c9" /> |
+
 
 ### 2. High-Speed & Industrial Interfaces (USB Type-C & RS-485)
 *90Ω impedance-controlled differential pair routing with length matching, inline TVS ESD protection placed directly at the connectors, and switchable 120Ω termination.*
