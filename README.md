@@ -34,43 +34,56 @@ The board handles precision temperature acquisition across wide thermal ranges, 
 ## System Architecture
 
 ```mermaid
-graph LR
+flowchart TD
     subgraph Power ["Power Subsystem"]
-        PWR_IN["12V DC Input"] --> DCDC_5V["AP63205WU-7 (DC-DC 5V, 2A)"]
-        PWR_IN --> DCDC_3V3["TPS54302DDCR (DC-DC 3.3V, 3A)"]
+        direction LR
+        VIN["12V DC Input"] --> DCDC5["AP63205WU-7 (5V/2A)"]
+        VIN --> DCDC3["TPS54302DDCR (3.3V/3A)"]
     end
 
     subgraph Sensors ["Analog & Sensor Front-End"]
-        PT100["RTD Sensor PT100"] --> MAX31865["MAX31865 (SPI)"]
-        TC["K-Type Thermocouple"] --> MAX6675["MAX6675 (SPI)"]
+        direction LR
+        PT100["RTD Sensor PT100"] --> MAX31["MAX31865 (SPI)"]
+        TC["K-Type Thermocouple"] --> MAX66["MAX6675 (SPI)"]
+    end
+
+    subgraph Interfaces ["External Interfaces"]
+        direction LR
+        HMI["HMI Touch Screen"]
+        USBH["USB Type-A Host"]
+        RS485["MAX3485 (RS-485)"]
     end
 
     subgraph Core ["Compute Core & Debug"]
         direction TB
-        subgraph STM_Block ["STM32 + Debug"]
-            STLINK["ST-Link (SWD)"] --> STM32["STM32 MCU"]
-            STM32 <-->|"SPI"| FLASH["SPI Flash"]
+        subgraph STM_Group ["STM32 & Debug"]
+            direction LR
+            STLINK["ST-Link (SWD)"] -.-> STM["STM32F405 MCU"]
+            STM <-->|SPI| FLASH["W25Q128 SPI Flash"]
         end
-        subgraph ESP_Block ["ESP32 + Flashing"]
-            USBC["USB Type-C (Prog)"] -->|"USB/UART"| ESP32["ESP32 (Wi-Fi / BLE)"]
-        end
-        STM32 <-->|"SPI / UART"| ESP32
-    end
 
-    subgraph Interfaces ["External Interfaces"]
-        USBA["USB Type-A (Host)"] <-->|"USB OTG"| STM32
-        MAX3485["MAX3485 (RS-485)"] <-->|"UART"| STM32
-        LCD["HMI Screen"] <-->|"UART"| STM32
+        subgraph ESP_Group ["ESP32 & Flashing"]
+            direction LR
+            USBC["USB Type-C (Prog)"] -.->|USB/UART| ESP["ESP32-S3 (Wi-Fi / BLE)"]
+        end
+
+        STM <-->|SPI / UART| ESP
     end
 
     subgraph Actuators ["Power & Actuators"]
-        ULN2803["ULN2803 Drivers"] --> RELAYS["Relays (Fans, Lamp)"]
-        STM32 -->|"GPIO / PWM"| ULN2803
-        STM32 -->|"PWM"| HEATER["Heater Control / Motor"]
+        direction LR
+        ULN["ULN2803 Driver"] --> REL["Relays (Fans, Lamp)"]
+        SSR["Heater Control (SSR)"]
     end
 
-    MAX31865 -->|"SPI"| STM32
-    MAX6675 -->|"SPI"| STM32
+    %% Main Connections
+    MAX31 & MAX66 -->|SPI| STM
+    HMI <-->|UART| STM
+    USBH <-->|USB OTG| STM
+    RS485 <-->|UART| STM
+
+    STM -->|GPIO / PWM| ULN
+    STM -->|PWM| SSR
 ```
 
 ---
