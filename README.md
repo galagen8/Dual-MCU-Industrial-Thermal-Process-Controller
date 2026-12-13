@@ -97,7 +97,7 @@ graph LR
 
 | 3.3V Buck Converter (2D Copper) | 3.3V Buck Converter (3D View) |
 | :---: | :---: |
-| <img width=55%" alt="3.3V 2D" src="https://github.com/user-attachments/assets/30f6659b-d0d5-4140-9b9a-a6256956bffb" /> | <img width="65%" alt="3.3V 3D" src="https://github.com/user-attachments/assets/6514f0ce-8f4c-45cb-8e3c-f5344e330494" /> |
+| <img width="55%" alt="3.3V 2D" src="https://github.com/user-attachments/assets/2052230c-d5a2-42ba-b95b-337c12cdb0d5" /> | <img width="65%" alt="3.3V 3D" src="https://github.com/user-attachments/assets/6514f0ce-8f4c-45cb-8e3c-f5344e330494" /> |
 
 | 5V Buck Converter (2D Copper) | 5V Buck Converter (3D View) |
 | :---: | :---: |
@@ -105,11 +105,12 @@ graph LR
 
 
 ### 2. High-Speed & Industrial Interfaces (USB Type-C & RS-485)
-*90Ω impedance-controlled differential pair routing with length matching, inline TVS ESD protection placed directly at the connectors, and switchable 120Ω termination.*
 
-| USB Type-C (90Ω Differential Pair) | RS-485 with SM712 Surge Protection |
+
+| RS-485 with SM712 Surge Protection | Screen ESD Protection (D9) |
 | :---: | :---: |
-| <img width="100%" alt="USB 2D" src="ВСТАВИТЬ_ССЫЛКУ_USB_2D" /> | <img width="100%" alt="RS485 2D" src="ВСТАВИТЬ_ССЫЛКУ_RS485_2D" /> |
+| <img width="75%" alt="ESD 2D" src="https://github.com/user-attachments/assets/b3c68847-6929-42a0-8f32-d1a52016743c" /> | <img width="55%" alt="RS485 2D" src="https://github.com/user-attachments/assets/5a009608-65a8-4cc8-9ab6-cb0dde02021a" /> |
+
 
 
 ---
