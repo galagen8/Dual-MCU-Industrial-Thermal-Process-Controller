@@ -4,6 +4,8 @@ A custom-designed industrial controller PCB built around a **dual-MCU architectu
 
 The board handles precision temperature acquisition across wide thermal ranges, isolated industrial communications, local HMI control, and high-power actuator switching.
 
+<img width="500" alt="PCB-FRONT_1" src="https://github.com/user-attachments/assets/f52f46f3-9baf-4bd2-a2b8-4465ba53dffb" />
+
 ---
 
 ## Key Hardware Features
@@ -84,17 +86,36 @@ graph LR
 
 ## Hardware Renders
 
-| Top View (Component Placement & Zoning) | Bottom View (Ground Partitioning & Routing) |
+| Top View (3D Render) | Bottom View (Ground Partitioning) |
 | :---: | :---: |
-| ![Top 3D Render](docs/top_3d.png) | ![Bottom 3D Render](docs/bottom_3d.png) |
+| <img width="100%" alt="PCB-FRONT" src="https://github.com/user-attachments/assets/59d564f5-720b-4dc8-b591-7a11342b1be2" /> | <img width="100%" alt="PCB-BOTTOM" src="https://github.com/user-attachments/assets/8665a6ad-d0ce-4443-83e7-c8fd713c5a65" /> | 
+
+## PCB Layout & EMC Details
+
+### 1. Step-Down Buck Converters (5V AP63205 & 3.3V TPS54302)
+*Minimized high-frequency switching loops, wide copper pours for thermal dissipation, dense ceramic decoupling, and via stitching to the ground plane.*
+
+| 3.3V Buck Converter (2D Copper) | 3.3V Buck Converter (3D View) |
+| :---: | :---: |
+| <img width="100%" alt="3.3V 2D" src="ВСТАВИТЬ_ССЫЛКУ_3V3_2D" /> | <img width="100%" alt="3.3V 3D" src="ВСТАВИТЬ_ССЫЛКУ_3V3_3D" /> |
+
+| 5V Buck Converter (2D Copper) | 5V Buck Converter (3D View) |
+| :---: | :---: |
+| <img width="100%" alt="5V 2D" src="ВСТАВИТЬ_ССЫЛКУ_5V_2D" /> | <img width="100%" alt="5V 3D" src="ВСТАВИТЬ_ССЫЛКУ_5V_3D" /> |
+
+### 2. High-Speed & Industrial Interfaces (USB Type-C & RS-485)
+*90Ω impedance-controlled differential pair routing with length matching, inline TVS ESD protection placed directly at the connectors, and switchable 120Ω termination.*
+
+| USB Type-C (90Ω Differential Pair) | RS-485 with SM712 Surge Protection |
+| :---: | :---: |
+| <img width="100%" alt="USB 2D" src="ВСТАВИТЬ_ССЫЛКУ_USB_2D" /> | <img width="100%" alt="RS485 2D" src="ВСТАВИТЬ_ССЫЛКУ_RS485_2D" /> |
+
 
 ---
 
 ## Repository Structure
 
 ```text
-├── docs/               # 3D renders, block diagrams, and layout screenshots
-├── firmware-drivers/   # Sanitized peripheral drivers (SPI sensors, RS-485 parser, FSM)
 └── README.md           # System architecture and hardware design overview
 ```
 
