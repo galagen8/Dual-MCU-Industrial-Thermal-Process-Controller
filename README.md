@@ -117,7 +117,7 @@ flowchart TD
 | <img width="55%" alt="5V 2D" src="https://github.com/user-attachments/assets/893bbadf-b606-4066-bb46-c0730cff6e6c" /> | <img width="65%" alt="5V 3D" src="https://github.com/user-attachments/assets/c38bd899-e380-4270-b486-e5fac4b596c9" /> |
 
 
-### 2. High-Speed & Industrial Interfaces (USB Type-C & RS-485)
+### 2. Industrial & HMI Interfaces (RS-485 & Protected UART)
 
 
 | RS-485 with SM712 Surge Protection | Screen ESD Protection (D9) |
@@ -134,4 +134,4 @@ flowchart TD
 └── README.md           # System architecture and hardware design overview
 ```
 
-> *Note: Full manufacturing files (Gerbers, BOM, native CAD schematics) are omitted due to commercial IP restrictions. Selected sanitized peripheral drivers and layout snapshots are provided to demonstrate hardware/firmware architecture.*
+> *Note: Full manufacturing files (Gerbers, BOM, native CAD schematics) are omitted due to commercial IP restrictions. layout snapshots are provided to demonstrate hardware/firmware architecture.*
