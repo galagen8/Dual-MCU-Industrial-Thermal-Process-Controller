@@ -2,7 +2,7 @@
 
 A custom-designed industrial controller PCB built around a **dual-MCU architecture (STM32 + ESP32)** for high-temperature thermal equipment, process automation, and remote telemetry. 
 
-The board handles precision temperature acquisition across wide thermal ranges, isolated industrial communications, local HMI control, and high-power actuator switching.
+The board handles precision temperature acquisition across wide thermal ranges, isolated industrial communications, local HMI control, and lever actuator switching.
 
 <img width="500" alt="PCB-FRONT_1" src="https://github.com/user-attachments/assets/f52f46f3-9baf-4bd2-a2b8-4465ba53dffb" />
 
