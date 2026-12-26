@@ -19,7 +19,7 @@ The board handles precision temperature acquisition across wide thermal ranges, 
 * **Power Distribution & Efficiency:**
   * Dual independent synchronous step-down DC-DC converters fed directly from a `12V DC` industrial rail:
     * **`TPS54302DDCR` (3.3V / 3A):** Dedicated rail for STM32 and ESP32, providing sufficient current headroom for Wi-Fi peak transients.
-    * **`AP63205WU-7` (5V / 2A):** Dedicated rail for peripheral logic, USB Host, and external sensors.
+    * **`AP63205WU-7` (5V / 2A):** Dedicated rail for USB Host and Touchscreen.
 * **Industrial & User Interfaces:**
   * **RS-485 (`MAX3485`):** Half-duplex industrial bus for Modbus RTU integration.
   * **USB Host (`Type-A`):** Data logging and firmware/profile loading via external USB flash drives.
