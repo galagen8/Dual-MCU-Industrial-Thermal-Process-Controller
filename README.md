@@ -26,8 +26,8 @@ The board handles precision temperature acquisition across wide thermal ranges, 
   * **HMI Interface (`UART`):** Dedicated port for an external touch display.
   * **External Storage:** On-board `SPI Flash` for non-volatile parameter and log storage.
 * **Power & Actuator Stage:**
-  * Relay driver array (`ULN2803`) controlling mechanical relays for auxiliary loads (cooling fans, chamber lighting).
-  * Dedicated PWM output for solid-state relay (SSR) heater control and motor drive, plus hardware limit switch inputs.
+  * Relay driver array (`ULN2803`) controlling mechanical relays for auxiliary loads (cooling fans, lighting).
+  * Dedicated PWM output for solid-state relay (SSR) heater control and motor lever drive, plus hardware limit switch inputs.
 
 ---
 
